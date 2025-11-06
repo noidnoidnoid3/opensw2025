@@ -4,6 +4,8 @@
 int main(void){
     foo();
     goo();
+
+    printf("... the end...\n");
     return 0;
     
 }
